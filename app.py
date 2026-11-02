@@ -9,13 +9,10 @@ def home():
 
 @app.route("/googlefd946c634cabb459.html")
 def google_verification():
-    # Esto le dice a Google "aquí estoy", sin depender de leer el archivo
     return "google-site-verification: googlefd946c634cabb459.html"
 
-# --- NUEVA RUTA PARA EL SITEMAP ---
 @app.route('/sitemap.xml', methods=['GET'])
 def sitemap():
-    # Le decimos a Google que la única página es la principal
     xml = '''<?xml version="1.0" encoding="UTF-8"?>
     <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
         <url>
@@ -25,6 +22,11 @@ def sitemap():
         </url>
     </urlset>'''
     return xml, 200, {'Content-Type': 'application/xml'}
+
+# --- NUEVA RUTA PARA ROBOTS.TXT ---
+@app.route('/robots.txt')
+def robots():
+    return "User-agent: *\nAllow: /\nSitemap: https://unclick-web.onrender.com/sitemap.xml", 200, {'Content-Type': 'text/plain'}
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
