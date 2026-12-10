@@ -174,7 +174,7 @@
         h2 span { -webkit-text-fill-color: var(--gold); color: var(--gold); font-size: 1.2rem; }
         h2[id] { scroll-margin-top: 6rem; }
 
-        /* NUEVO: Franja de Garantías (Confianza) */
+        /* Franja de Garantías (Confianza) */
         .trust-bar {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -200,7 +200,7 @@
         .trust-item strong { font-family: 'Sora', sans-serif; font-size: 0.95rem; color: var(--text-main); }
         .trust-item span { font-size: 0.8rem; color: var(--text-muted); }
 
-        /* NUEVO: Sección de Imágenes Promocionales */
+        /* Sección de Imágenes Promocionales */
         .promo-section {
             margin-top: 3.5rem;
             text-align: center;
@@ -291,7 +291,7 @@
             margin-bottom: 1rem;
         }
 
-        /* NUEVO: Estilos para Testimonios */
+        /* Estilos para Testimonios */
         .testimonial-card { justify-content: flex-start; gap: 0.8rem; }
         .stars { color: var(--gold); letter-spacing: 3px; font-size: 1.1rem; }
         .testimonial-card p { font-style: italic; color: var(--text-muted); margin: 0; }
@@ -570,7 +570,7 @@
         </a>
     </header>
 
-    <!-- NUEVA SECCIÓN: Garantías de Confianza -->
+    <!-- Franja de Garantías -->
     <section class="trust-bar" aria-label="Garantías del servicio">
         <div class="trust-item">
             <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
@@ -718,22 +718,22 @@
             </div>
         </div>
 
-        <!-- NUEVA SECCIÓN: Banner Plataformas (Imagen 1) -->
+        <!-- Banner Plataformas -->
         <div class="promo-section">
             <h2 id="servicios-digitales"><span>▪</span> Catálogo de Servicios y Plataformas</h2>
-            <img src="{{ url_for('static', filename='plataformas.jpg') }}" alt="Más de 200 plataformas disponibles: Canva, ChatGPT, Office 365, Xbox, etc." loading="lazy" decoding="async">
+            <img src="{{ url_for('static', filename='plataformas.webp') }}" alt="Más de 200 plataformas disponibles: Canva, ChatGPT, Office 365, Xbox, etc." loading="lazy" decoding="async">
         </div>
 
-        <!-- NUEVA SECCIÓN: Internet, TV y Telefonía (Imagen 2) -->
+        <!-- Internet, TV y Telefonía -->
         <div class="promo-section">
             <h2><span>▪</span> Internet + TV + Telefonía</h2>
-            <img src="{{ url_for('static', filename='internet-tv.jpg') }}" alt="Planes móviles y televisión satelital de Claro, Tigo, Movistar y ETB" loading="lazy" decoding="async">
+            <img src="{{ url_for('static', filename='servicio hogar.webp') }}" alt="Planes móviles y televisión satelital de Claro, Tigo, Movistar y ETB" loading="lazy" decoding="async">
         </div>
 
-        <!-- NUEVA SECCIÓN: Créditos y Soluciones Financieras (Imagen 3) -->
+        <!-- Créditos y Soluciones Financieras -->
         <div class="promo-section">
             <h2><span>▪</span> Soluciones Financieras a tu Medida</h2>
-            <img src="{{ url_for('static', filename='creditos.jpg') }}" alt="Créditos de libranza, hipotecarios, tarjetas de crédito y libre inversión" loading="lazy" decoding="async">
+            <img src="{{ url_for('static', filename='creditos.webp') }}" alt="Créditos de libranza, hipotecarios, tarjetas de crédito y libre inversión" loading="lazy" decoding="async">
         </div>
 
         <!-- SOPORTE TÉCNICO DESTACADO -->
@@ -762,7 +762,7 @@
             </div>
         </div>
 
-        <!-- NUEVO SERVICIO: CREACIÓN DE PÁGINAS WEB -->
+        <!-- CREACIÓN DE PÁGINAS WEB -->
         <h2 id="diseno-web"><span>▪</span> Desarrollo Web para tu Negocio</h2>
         <div class="grid">
             <div class="card" style="border-color: var(--gold); background: linear-gradient(135deg, rgba(212,175,55,0.1), rgba(15,15,20,0.9));">
@@ -780,7 +780,7 @@
             </div>
         </div>
 
-        <!-- NUEVA SECCIÓN: TESTIMONIOS -->
+        <!-- TESTIMONIOS -->
         <h2 id="testimonios"><span>▪</span> Lo que dicen nuestros clientes</h2>
         <div class="grid">
             <div class="card testimonial-card">
